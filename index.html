@@ -5,15 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>QoL-Utils</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <div class="app">
     <header class="topbar">
       <a href="#" class="brand">
-        <h1>QoL-Utils</h1>
-        <p class="tagline">Kleine Tools für den täglichen Kram.</p>
+        <span class="brand-mark"></span>
+        <span class="brand-text">
+          <span class="brand-name">QoL-Utils</span>
+          <span class="tagline">Kleine Tools für den täglichen Kram.</span>
+        </span>
       </a>
+      <span class="version-badge" id="version-badge"></span>
     </header>
     <main id="tool-main"></main>
   </div>
